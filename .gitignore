@@ -1,0 +1,15 @@
+# Python cache and local environment
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local experiment data; retain empty directory placeholders in the repo
+results/*
+!results/.gitkeep
+dataset/*
+!dataset/.gitkeep
+
+# Temporary editor files and locally exported paper figures
+tempCodeRunnerFile.*
+/tonal_weights.*
